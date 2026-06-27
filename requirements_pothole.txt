@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+matplotlib
+roboflow
+requests
+fastapi
+kaleido
+python-multipart
+uvicorn
